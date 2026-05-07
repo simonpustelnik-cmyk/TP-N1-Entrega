@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ravioles 2027</title>
+    <meta
+      name="Description"
+      content="Vendemos ravioles para ir a Europa en el 2027"
+    />
+    <!-- css - linkear -->
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+  <body>
+    <!-- es semantica header -->
+    <header class="header">
+      <div class="logo-container">
+       <img class = "imagen" src="./assets/raviolesLogo.png" alt="Logo de Ravioles 2027" />
+
+       <br>
+
+        <!-- un solo h1 por .html -->
+        <!-- <h1 class = "titulo">Ravioles 2027</h1> -->
+      </div>
+      <!-- etiqueta semantica - navegacion -->
+      <nav>
+        <!-- Etiquetas de listas -->
+        <!-- Ordenada, desordenada y de definiciones -->
+        <!-- una etiqueta contenedora -->
+        <ul>
+          <!-- etiquetas de lista -->
+          <li>
+            <!-- link -->
+            <a href="#inicio">Inicio</a>
+          </li>
+          <li>
+            <!-- funcion de a - anchor, una de las funciones es movernos dentro de nuestro sitio -->
+            <a href="#recetas">Nuestras recetas</a>
+          </li>
+          <li><a href="#productos">Productos</a></li>
+          <li>
+            <!-- otra funcion de a es llevarno a otra url  -->
+            <a href="https://mercadolibre.com.ar">Comprar</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="hero">
+        <!-- <h2>Hero</h2> -->
+        <p>Los mejores ravioles artesanales para ayudarnos a cumplir nuestro viaje a Europa 2027.</p>
+        <a href="#formularios">Hace tu pedido</a>
+      </section>
+
+      <hr>
+
+      <section id="recetas">
+        <h2>Nuestras recetas</h2>
+        <div class="card-container">
+          <!-- otra etiqueta semantica - article -->
+          <article class="recetas">
+            <img src="./assets/ricota.jpg" alt="Imagen de ravioles de ricota" />
+            <h3>Ravioles de Ricota</h3>
+            <p>Ravioles de ricota caseros elaborados con ingredientes frescos.</p>
+            <!-- otra funcion de a - llevarnos a otra pagina de nuestro sitio -->
+            <a href="./pages/ricota.html" target="_blank">Ver receta</a>
+          </article>
+          <article class="recetas">
+            <img src="./assets/carne.jpg" alt="Imagen de ravioles de carne" />
+            <h3>Ravioles de Carne</h3>
+            <p>Ravioles rellenos de carne condimentada y masa artesanal.</p>
+            <!-- otra funcion de a - llevarnos a otra pagina de nuestro sitio -->
+            <a href="./pages/carne.html" target="_blank">Ver receta</a>
+          </article>
+          <article class="recetas">
+            <img src="./assets/verdura.jpg" alt="Imagen de ravioles de verdura" />
+            <h3>Ravioles de Verdura</h3>
+            <p>Ravioles rellenos de verduras frescas y queso.</p>
+            <!-- otra funcion de a - llevarnos a otra pagina de nuestro sitio -->
+            <a href="./pages/verdura.html" target="_blank">Ver receta</a>
+          </article>
+        </div>
+      </section>
+
+      <hr>
+
+      <section id="productos">
+        <h2>Nuestros productos</h2>
+        <p>Ofrecemos ravioles y pastas artesanales con distintos rellenos y sabores.</p>
+
+        <section>
+         <table border="1">
+        <thead><tr>
+            <th rowspan="3">Tipo de producto</th>
+            <th colspan="2">Detalles del producto</th>
+          </tr>
+          <tr>
+            <th>Relleno</th>
+            <th>Precio</th>
+        </thead>
+
+    <tbody>
+      <tr>
+        <td rowspan="3">Ravioles</td>
+        <td>Ricota</td>
+        <td>$1500</td>
+      </tr>
+      <tr>
+        <td>Carne</td>
+        <td>$1700</td>
+      </tr>
+      <tr>
+        <td>Verdura</td>
+        <td>$1200</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+        <br>
+        <a href="https://mercadolibre.com.ar">Comprar productos</a>
+      </section>
+
+      <hr>
+
+      <section>
+        <h2>Hacer pedido</h2>
+        <!-- formularios -->
+        <!-- es una etiqueta contenedora de todos las etiquetas de formulario-->
+        <form id="formularios">
+          <div>
+            <label for="nombre">Ingrese su nombre</label>
+            <input name="nombre" type="text" id="nombre" placeholder="Juan Perez" />
+          </div>
+          <div>
+            <label for="telefono">Telefono</label>
+            <input name="telefono" type="tel" id="telefono" placeholder="ingresa tu telefono" />
+          </div>
+          <!-- <div>
+            <label for="password">Password</label>
+            <input name="password" type="password" id="password" />
+          </div> -->
+          <div>
+            <label for="email">Email</label>
+            <input name="email" type="email" id="email" />
+          </div>
+          <div>
+            <label for="fecha">Fecha de entrega</label>
+            <input name="fecha" type="datetime-local" id="fecha" />
+          </div>
+          <!-- <div>
+            <label for="color">Color</label>
+            <input name="color" type="color" id="color" />
+          </div> -->
+          <!-- <div>
+            <label for="archivo">Subir tu archivo</label>
+            <input name="archivo" type="file" id="archivo" />
+          </div> -->
+           <div>
+            <!-- los tipo checkbox es para multiple y los radios para uno solo  -->
+            <!-- investigar como se hace que se seleccione solo uno -->
+            <label>Propina? (%5)<input type="checkbox" /></label>
+          </div> 
+          <!-- otras etiquetas -->
+          <!-- <textarea name="" id=""></textarea> -->
+          <div>
+            <select>
+              <label>Tipo de producto</label>
+              <optgroup>
+                <option value="carne">Carne</option>
+                <option value="ricota">Ricota</option>
+                <!-- sirve para agrupar opciones -->
+                <!-- se puede agregar un titulo, como se hace? -->
+                <option value="verdura">Verdura</option>
+              </optgroup>
+            </select>
+          </div>
+          <br>
+
+          <input type="submit" />
+        </form>
+
+        <!-- la etiqueta button puede ir fuera de un formulario -->
+        <!-- <button>Esto es un boton</button> -->
+      </section>
+    </main>
+    <footer>
+      <div class="colum-container">
+        <div class="element-1 logo">
+          <!-- <img src="./assets/raviolesLogo.png" alt="Logo de Ravioles 2027" /> -->
+          <!-- <p>Ravioles artesanales hechos con amor para nuestro viaje a Europa 2027.</p> -->
+        </div>
+        <div class="element-2">
+          <label>Visitanos en:</label>
+          <br></br>
+          <!-- Mapa -->
+          <!-- Embeber contenido -iframe -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12197.457175916972!2d-71.3601279258728!3d-40.156442081633!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x96110f7120aee59d%3A0x4605ff7398dbdbbc!2sMamuschka!5e0!3m2!1ses-419!2sar!4v1777067211333!5m2!1ses-419!2sar"
+            width="400"
+            height="200"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <!-- Semantica de direccion -->
+          <address>San Martin de los Andes</address>
+        </div>
+
+        <hr>
+
+        <div class="element-3">
+          <p>Seguinos en:</p>
+          <!-- funcionalidad 3 de a -->
+          <ol>
+            <li><a href="https://web.whatsapp.com/">Whatsapp</a></li>
+            <li><a href="tel:3644277105">Telefono</a></li>
+            <li><a href="mailto:simonpustelnik@epet12smandes.edu.ar">Correo</a></li>
+          </ol>
+          <!-- ol>li*3>a -->
+        </div>
+      </div>
+      <div class="author">
+        <p>Hechos con amor <3</p>
+        <!-- tabas -->
+        <!-- etiqueta contenedora table -->
+        <!-- <table border="1"> -->
+          <!-- tr -> table row -->
+          <!-- th -> table header -->
+          <!-- td -> table data -->
+          <!-- <tr>
+            <th>Datos</th>
+            <th>f</th>
+            <th>f<sub>r</sub></th>
+            <th>f <sub>acumulada</sub></th>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>3</td>
+            <td>3/5</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>3</td>
+            <td>3/5</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>3</td>
+            <td>3/5</td>
+            <td>3</td>
+          </tr>
+        </table> -->
+
+      </div>
+    </footer>
+  </body>
+</html>
